@@ -1,4 +1,4 @@
-# Preflight AI — project context
+
 
 ## What this is
 Preflight AI is **the pre-approval layer for AI spend**: describe an AI task, workflow, or coding job, and get variance-honest cost forecasts (P50/P90/blowout) across all major AI platforms *before* any money is spent. Positioning and strategy live in `../Preflight-AI-Business-Plan-v2.docx`. Category framing: we **predict and pre-approve** spend; observability tools (Helicone, Langfuse) only watch it after the fact. The four-stage product loop is Predict → Approve → Enforce → Learn.
